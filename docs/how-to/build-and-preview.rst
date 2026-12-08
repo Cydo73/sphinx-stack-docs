@@ -31,9 +31,17 @@ Before you start, make sure that you have ``make``, ``python3``, ``python3-venv`
 
 .. code-block:: bash
 
-    sudo apt update
-    sudo apt install make python3 python3-venv python3-pip
+   sudo apt update
+   sudo apt install make python3 python3-venv python3-pip
 
+Using Sphinx Stack on Windows
+-----------------------------
+
+The installation instructions in this guide use Ubuntu's ``apt`` package manager. 
+
+If you're using Windows, run the Sphinx Stack workflow from an Ubuntu terminal under Windows Subsystem for Linux (WSL2), rather than Windows PowerShell.
+
+For instructions on setting up Ubuntu under WSL2, see `Canonical's guide to setting up WSL on Windows <https://github.com/canonical/open-documentation-academy/blob/main/website/docs/howto/get-started/using_wsl.md>`_.
 
 Manage Python environment
 -------------------------
@@ -118,7 +126,6 @@ documentation again, run the following command:
 .. code-block:: bash
 
     make clean && make html
-
 
 View the documentation
 ----------------------
@@ -221,20 +228,3 @@ On Linux, required packages can be installed with:
     heading-styled rubric in the HTML output. See the default ``index.rst`` for an
     example. Rubric-based headings aren't included as entries in the table of contents
     or the navigation sidebar.
-
-## Using Sphinx Stack on Windows
-
-The Sphinx Stack build commands use GNU Make and a Linux-style Python environment. The installation instructions in this guide use Ubuntu's `apt` package manager.
-
-If you're using Windows, you can run the documented workflow through Ubuntu on Windows Subsystem for Linux (WSL2).
-
-After installing Ubuntu under WSL2, open its terminal and install the prerequisites:
-
-```bash
-sudo apt update
-sudo apt install make python3 python3-venv python3-pip
-```
-
-Run the Sphinx Stack build commands from the Ubuntu terminal, rather than Windows PowerShell.
-
-For installation instructions, see Canonical's [guide to setting up WSL on Windows](https://github.com/canonical/open-documentation-academy/blob/main/website/docs/howto/get-started/using_wsl.md).
